@@ -1,54 +1,29 @@
-<h1 align="center">Hi, I'm Romain</h1>
-<h3 align="center">I'm an AI engineer</h3>
-<p align="center">I like building some stuff that nobody wants</p>
+# Romain DUJARDIN
 
-<p align="center">
-  <a href="https://github.com/romaindujardin?tab=followers"><img src="https://img.shields.io/github/followers/romaindujardin?style=flat&logo=github&color=blue" alt="GitHub Followers" /></a>
-  <img src="https://img.shields.io/github/stars/romaindujardin?style=flat" alt="Github Stars" />
-  <img src="https://komarev.com/ghpvc/?username=romaindujardin&color=green&style=flat" alt="Profile Views" />
+<p align="left">
   <a href="https://www.linkedin.com/in/dujardin-romain/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn Profile" /></a>
+  <a href="https://romaindujardin.github.io/cv/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-romain-black?style=flat-square" /></a>
   <a href="https://www.malt.fr/profile/romaindujardin"><img src="https://img.shields.io/badge/Malt-FC575E?style=flat&logo=malt&logoColor=white" alt="Malt Profile" /></a>
+  <img src="https://komarev.com/ghpvc/?username=romaindujardin&color=green&style=flat" alt="Profile Views" />
+  <a href="mailto:dujardin.romain@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail" /></a>
 </p>
 
+Je suis ingénieur IA, intéressé par les systèmes d'IA appliqués, la vision par
+ordinateur, l'IA générative et l'infrastructure logicielle qui rend les modèles
+fiables en production.
 
-<br>
+Diplômé d'ingénieur en Intelligence Artificielle de JUNIA ISEN (2026), je
+travaille aujourd'hui sur des projets d'IA appliqués pour l'industrie — ouvert
+aux postes comme aux collaborations.
 
-<!-- Section Intérêts (corrigée pour éviter de nicher <ul> dans <p>) -->
-<h3>👀 My centers of interest :</h3>
-<ul>
-  <li>New technology, stuffs, tools ...</li>
-  <li>Financial market</li>
-  <li>AI</li>
-  <li>Sports like football</li>
-</ul>
+J'ai travaillé en entreprise, de la vision par ordinateur et l'IA générative aux
+infrastructures back-end, en passant par les pipelines ML, le déploiement
+conteneurisé et l'imagerie quantitative de composites.
 
-<br>
+Auparavant, j'ai travaillé chez Safran Ceramics, en France, et à l'UQAR, au
+Québec, sur des systèmes d'IA de production.
 
-<!-- Section Projets Mis en Avant -->
-<h2 align="center">🚀 Some projects that I did :</h2>
-<table align="center">
-  <tr>
-    <!-- Projet 1 -->
-    <td align="center" style="padding: 10px;">
-      <a href="https://github.com/Romaindujardin/romAIn">
-        <p><strong>romAIn</strong></p>
-        <!-- Remplacement du style CSS par l'attribut width pour une meilleure compatibilité -->
-        <img src="https://github.com/user-attachments/assets/a40be7e6-0144-4904-92c4-a35a88917500" alt="romAIn" width="390" />
-      </a>
-    </td>
-    <!-- Projet 2 -->
-    <td align="center" style="padding: 10px;">
-      <a href="https://github.com/Project-Group-AI/I-LLM">
-        <p><strong>I-LLM</strong></p>
-        <img src="https://github.com/user-attachments/assets/1783633f-4126-47a2-ac3b-99e9e54d0271" alt="I-LLM" width="260" />
-      </a>
-    </td>
-    <!-- Projet 3 -->
-    <td align="center" style="padding: 10px;">
-      <a href="https://github.com/Romaindujardin/NLP-Classification">
-        <p><strong>Classification LSTM</strong></p>
-        <img src="https://github.com/user-attachments/assets/f93e3460-dff4-4dda-9664-15af2e5c13fd" alt="Classification LSTM" width="260" />
-      </a>
-    </td>
-  </tr>
-</table>
+---
+
+**Find me:**  
+[rishia.in](https://rishia.in) · [LinkedIn](https://www.linkedin.com/in/rishi2220/) · [rishia.it.24@nitj.ac.in](mailto:rishia.it.24@nitj.ac.in)
