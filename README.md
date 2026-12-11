@@ -26,4 +26,4 @@ Québec, sur des systèmes d'IA de production.
 ---
 
 **Find me:**  
-[rishia.in](https://rishia.in) · [LinkedIn](https://www.linkedin.com/in/rishi2220/) · [rishia.it.24@nitj.ac.in](mailto:rishia.it.24@nitj.ac.in)
+[romain.cv](https://romaindujardin.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/dujardin-romain) · [dujardin.romain@icloud.com](mailto:dujardin.romain@icloud.com)
